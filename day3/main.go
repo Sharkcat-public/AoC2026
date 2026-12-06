@@ -29,7 +29,7 @@ func main() {
 
 	reg_sum := get_normal_squares(coords)
 	fmt.Println(reg_sum)
-	sum := get_all_squares(coords) - reg_sum
+	sum := get_all_squares(coords) //- reg_sum
 	fmt.Println(sum)
 
 	if err := scanner.Err(); err != nil {
@@ -61,12 +61,12 @@ func get_normal_squares(coords []coord) int {
 	return sum
 }
 
-// and we're getting regular squares twice wahoo
+// and we're getting regular squares twice wahoo; nevermind thank you ta trix
 func get_all_squares(coords []coord) int {
 	sum := 0
 	for _, fst := range coords {
 		for _, sec := range coords {
-			if sec.x >= fst.x && sec.y >= fst.y && !(fst.x == sec.x && fst.y == sec.y) {
+			if sec.x >= fst.x && sec.y > fst.y && !(fst.x == sec.x && fst.y == sec.y) {
 				// fmt.Printf("%d %d\n", fst, sec)
 				third := false
 				fourth := false
