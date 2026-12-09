@@ -137,5 +137,4 @@ func get_all_nums(num int, functions []func(int) int, numbers *[]int) {
 			get_all_nums(res, functions, numbers)
 		}
 	}
-	return
 }
